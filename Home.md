@@ -14,6 +14,10 @@ Welcome!
 * Images that don't belong to a specific page are under src/img.
 
 ## Final things to keep in mind
-* When adding images, please make sure to resize them so that they don't take forever to load for people with less internet badnwidth.
+* When adding images, please make sure to resize them so that they don't take forever to load for people with less internet bandwidth.
 * Tech debt can add up quickly - please make sure to keep your variable names clear and your code readable.
 * When in doubt, ask Adhiv/Jen!
+
+## Previous contributors
+* Fall 2020: Jen, Adhiv, Abi, Ivan, Arth
+* Pre-2020: Naomi, Pranav
